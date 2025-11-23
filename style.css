@@ -1,0 +1,123 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+    background: #0b1729;
+    color: white;
+}
+
+header {
+    width: 100%;
+    background: #0f2342;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    position: sticky;   
+    top: 0;
+    z-index: 1000;
+}
+
+header h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+
+#logout-btn {
+    background: #1877f2;
+    border: none;
+    padding: 4px 10px; 
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    font-size: 12px;   
+    transition: 0.2s;
+}
+
+#logout-btn:hover {
+    background: #145dbf;
+}
+
+/* ================== Post Container ================== */
+.post-container {
+    max-width: 500px;
+    width: 100%;
+    margin: 120px auto 50px auto; /* top margin = header height + spacing */
+    padding: 20px;
+    background: #152a4d;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+/* Inputs, Textarea, Select, Buttons */
+input, textarea, select, button {
+    width: 100%;
+    padding: 10px;          /* thoda chhota */
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #3b4b6b;
+    background: #1d355c;
+    color: white;
+    box-sizing: border-box;
+    font-size: 12px;        /* chhota font */
+}
+
+/* Post Button */
+button.post-btn {
+    background: #1a73e8;
+    border: none;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+    padding: 6px 12px;       /* chhota aur compact */
+    font-size: 12px;
+    border-radius: 4px;
+    transition: 0.2s;
+}
+
+button.post-btn:hover {
+    background: #135cc4;
+}
+
+/* ================== Posts ================== */
+.post {
+    background: #152a4d;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border-left: 4px solid #1a73e8;
+    color: white;
+}
+
+.post img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+
+.like-btn {
+    cursor: pointer;
+    color: #ff4d4d;
+    font-size: 16px;  
+    margin-right: 10px;
+    transition: 0.2s;
+}
+
+.like-btn:hover {
+    transform: scale(1.2);
+}
+
+.delete-btn {
+    float: right;
+    cursor: pointer;
+    color: #b0b0b0;
+    transition: 0.2s;
+}
+
+.delete-btn:hover {
+    color: #ff4d4d;
+}

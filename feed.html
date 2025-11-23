@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Social Feed</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>Welcome, <span id="user-name"></span></h2>
+  <button onclick="logout()" id="logout-btn">Logout</button>
+</header>
+
+<div class="post-container">
+  <div class="post-creator">
+    <textarea id="post-text" placeholder="What's on your mind?"></textarea>
+    <input type="text" id="post-img" placeholder="Image URL (optional)">
+    <button onclick="createPost()">Post</button>
+  </div>
+
+  <input type="text" id="search" placeholder="Search posts..." onkeyup="searchPosts()">
+
+  <select id="sort" onchange="sortPosts()">
+    <option value="latest">Latest First</option>
+    <option value="oldest">Oldest First</option>
+    <option value="mostLiked">Most Liked</option>
+  </select>
+
+  <div id="feed"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
